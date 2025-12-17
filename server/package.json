@@ -1,0 +1,23 @@
+{
+  "name": "lyriccue-auth-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch server/api.ts",
+    "build": "tsc",
+    "start": "node dist/api.js"
+  },
+  "dependencies": {
+    "better-auth": "^1.4.6",
+    "better-sqlite3": "^11.0.0",
+    "drizzle-orm": "^0.45.0",
+    "hono": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.8.3"
+  }
+}
+
